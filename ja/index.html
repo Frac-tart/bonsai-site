@@ -1,0 +1,286 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Bonsai: AI エージェントと同じ地図で考えるマインドマップ</title>
+<meta name="description" content="Bonsai は Git の履歴を持つ、Mac・Windows 用のマインドマップです。Claude Code や Codex が MCP で同じマップを読み書きします。個人の非商用なら 3 プロジェクトまで無料。仕事で使うなら Pro（買い切り 5,000 円）。">
+<link rel="canonical" href="https://bonsai-mind.app/ja/">
+<link rel="alternate" hreflang="en" href="https://bonsai-mind.app/">
+<link rel="alternate" hreflang="ja" href="https://bonsai-mind.app/ja/">
+<link rel="alternate" hreflang="x-default" href="https://bonsai-mind.app/">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="Bonsai">
+<meta property="og:title" content="Bonsai: 思考を、カタチに。">
+<meta property="og:description" content="Git の履歴を持つマインドマップ。AI エージェントも MCP で同じマップを読み書きします。">
+<meta property="og:url" content="https://bonsai-mind.app/ja/">
+<meta property="og:image" content="https://bonsai-mind.app/assets/og/og-ja.png">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:locale" content="ja_JP">
+<meta property="og:locale:alternate" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#F1F2EE">
+<link rel="icon" href="../favicon.ico" sizes="any">
+<link rel="icon" href="../assets/icon/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="../assets/icon/apple-touch-icon.png">
+<link rel="preload" href="../assets/fonts/mplusrounded1c-800-latin.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../assets/css/site.css">
+<script>document.documentElement.classList.add('js')</script>
+</head>
+<body>
+<a class="skip" href="#main">本文へ移動</a>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="../assets/icon/favicon.svg" alt="" width="30" height="30">Bonsai</a>
+    <nav aria-label="サイト">
+      <a class="hide-s" href="#pricing">価格</a>
+      <a class="hide-s" href="#faq">よくある質問</a>
+      <a href="../" hreflang="en" lang="en">English</a>
+      <a class="btn small" href="#get">ダウンロード</a>
+    </nav>
+  </div>
+</header>
+
+<main id="main" class="tree">
+
+  <div class="hero">
+    <div class="wrap">
+      <div class="hero-text">
+        <h1 class="knot">思考を、<br>カタチに。</h1>
+        <p class="lead">Bonsai は、無限に広がるキャンバスのマインドマップです。保存のたびに Git の履歴が残ります。計画もコメントも、方針を変えた理由も一か所にまとまり、AI エージェントも<mark class="hl">同じ地図</mark>を読んで書き込みます。</p>
+        <p class="child"><strong>bonsai-mind-mcp</strong>アプリに入っている MCP サーバー。Claude Code や Codex が、あなたのパソコンの中でつながります。</p>
+        <div class="actions">
+          <a class="btn" href="#pricing" data-link="mac"><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="currentColor" d="M12 3a1 1 0 0 1 1 1v9.6l3.3-3.3a1 1 0 1 1 1.4 1.4l-5 5a1 1 0 0 1-1.4 0l-5-5a1 1 0 1 1 1.4-1.4L11 13.6V4a1 1 0 0 1 1-1Zm-7 15a1 1 0 0 1 1 1v1h12v-1a1 1 0 1 1 2 0v2a1 1 0 0 1-1 1H5a1 1 0 0 1-1-1v-2a1 1 0 0 1 1-1Z"/></svg>Mac 版をダウンロード</a>
+          <a class="btn quiet" href="#pricing" data-link="windows">Windows 版をダウンロード</a>
+        </div>
+        <p class="micro">個人の非商用なら 3 プロジェクトまで無料。MCP と書き出しも使えます。仕事で使うなら Pro（買い切り 5,000 円）。</p>
+      </div>
+      <figure class="shot shot-hero">
+        <picture>
+          <source media="(max-width: 720px)" srcset="../assets/img/hero-m-780.webp" width="780" height="326">
+          <img src="../assets/img/hero-1800.webp" srcset="../assets/img/hero-900.webp 900w, ../assets/img/hero-1800.webp 1800w" sizes="(max-width: 1100px) 100vw, 900px" width="1800" height="1125" alt="Bonsai の画面（英語表示）。Offline sync for Field Notes 2.4 という計画のマップが、要件、ハイライトの入った方式案、取りやめた案、決定、Claude Code と Codex に割り当てたタスクへ枝分かれしている。右のコメント欄には、メンバー同士の短いやり取りが並ぶ。" fetchpriority="high">
+        </picture>
+      </figure>
+    </div>
+  </div>
+
+  <!-- プロモ動画を入れるときは、ここに <section id="video"> を置く（README.md の「動画を足すとき」） -->
+
+  <section id="shape" aria-labelledby="shape-h">
+    <div class="wrap">
+      <h2 id="shape-h" class="knot">引っかかった一語から、次の枝へ</h2>
+    </div>
+    <div class="wrap feature">
+      <div class="text prose">
+        <p>Tab で子、Enter で兄弟のノードが増え、並べ方は Bonsai が整えます。メモの中に気になる言葉があれば、そこをハイライトして枝を出せます。新しいノードはその言葉から伸びるので、1 週間後に見返しても、何がきっかけだったかが分かります。</p>
+        <p>メモはプレーンテキストでも Markdown でも書けて、コードブロックも使えます。YouTube やウェブのリンクを貼ったり、PDF やスライド、画像を落としたりすれば、ノードの中に収まります。</p>
+      </div>
+      <div class="media">
+        <figure class="shot">
+          <img src="../assets/img/branch-1200.webp" srcset="../assets/img/branch-700.webp 700w, ../assets/img/branch-1200.webp 1200w" sizes="(max-width: 1100px) 100vw, 640px" width="1200" height="855" loading="lazy" decoding="async" alt="Merge approach というノードに、2 か所のハイライト。黄色のハイライトから、How rare? Check the beta logs という子ノードへ線が伸びている。隣には灰色の取りやめた案と、Important の印が付いた決定のノード。">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="history" aria-labelledby="history-h">
+    <div class="wrap">
+      <h2 id="history-h" class="knot">保存するたび、足あとが残る</h2>
+    </div>
+    <div class="wrap feature flip">
+      <div class="text prose">
+        <p>プロジェクトの中身は、ただの JSON ファイルが入ったフォルダです。そのフォルダが、そのまま Git のリポジトリになっています。メッセージを付けて保存すれば、誰がいつ何を変えたかを後からたどれます。火曜日に取りやめた案も、それを置き換えた保存の一つ前に残っています。</p>
+        <p>Pro なら、GitHub やファイルサーバーを通してプロジェクトを共有でき、前の版にも戻せます。戻す操作は新しい保存として記録されるので、履歴は消えません。</p>
+      </div>
+      <div class="media">
+        <figure class="shot narrow">
+          <img src="../assets/img/history-720.webp" width="680" height="1120" loading="lazy" decoding="async" alt="Git タブ（英語表示）。2 人による 6 つの保存が並ぶ。Start the offline sync plan から、Switch to last-write-wins per note with a conflict picker、Add tasks for the conflict picker まで。">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="agents" aria-labelledby="agents-h">
+    <div class="wrap">
+      <h2 id="agents-h" class="knot">AI と同じ地図で考える</h2>
+    </div>
+    <div class="wrap feature even">
+      <div class="text prose">
+        <p>Bonsai には、パソコンの中で動く MCP サーバー <code>bonsai-mind-mcp</code> が付いています。一度登録すれば、Claude Code や Codex などの MCP クライアントが、マップを読み、ノードを足し、文をハイライトし、コメントと Git の履歴を読めるようになります。Bonsai を開いていれば、AI の書き込みはその場でキャンバスに現れます。</p>
+<pre class="cmd" tabindex="0" aria-label="Mac の Claude Code に MCP サーバーを登録するコマンド"><span class="c"># Mac、Claude Code</span>
+claude mcp add --scope user bonsai-mind-mcp -- \
+  /Applications/Bonsai.app/Contents/MacOS/bonsai-server mcp</pre>
+        <p class="aside">Bonsai 自体は AI のモデルを持たず、AI の API も呼びません。いま使っているエージェントと組み合わせて使います。</p>
+      </div>
+      <div class="media">
+        <figure class="shot">
+          <img src="../assets/img/agents-1000.webp" width="1000" height="745" loading="lazy" decoding="async" alt="Tasks というノードの下に 3 つのタスク。Claude Code 担当の Conflict picker screen、JSON のコードブロックが入った Codex 担当の Sync queue on disk、Mina Park 担当の Test: two devices, one note。">
+        </figure>
+      </div>
+    </div>
+  </section>
+
+  <section id="handoff" aria-labelledby="handoff-h">
+    <div class="wrap">
+      <div class="prose">
+        <h2 id="handoff-h" class="knot">次の AI に、経緯ごと渡す</h2>
+        <p>新しく始めた AI のセッションは、それまでの話を何も知りません。プロジェクトを ZIP 1 つに書き出すと、全体の構成、ノードごとの Markdown、コメント、差分つきの Git の履歴がまとめて入ります。その ZIP を渡せば、次のセッションは前の続きから始められます。</p>
+      </div>
+      <ol class="steps">
+        <li><strong>「ZIP (AI に読ませる用)」で書き出す</strong><span>上のバーの書き出しボタンから選びます。</span></li>
+        <li><strong>AI に渡す</strong><span>Claude、ChatGPT、ターミナルのエージェントなど。</span></li>
+        <li><strong>何が変わったか、なぜかを聞く</strong><span>変えた理由は、履歴に残っています。</span></li>
+      </ol>
+      <div class="handoff">
+        <figure class="shot">
+          <img src="../assets/img/export-1000.webp" width="1000" height="497" loading="lazy" decoding="async" alt="書き出しの画面（英語表示）。PNG、PDF、ZIP (for AI) の 3 つから選べる。ZIP には、すべてのデータ、添付、git の履歴、README、PNG と PDF が入ると書かれている。">
+        </figure>
+        <div class="finding prose">
+          <p>途中で方針が変わった小さなプロジェクトで試しました。ZIP を渡したセッションには、なぜ方針を変えたかまで伝わりました。同じプロジェクトを手書きの要約で渡したセッションには、そこが伝わりませんでした。</p>
+          <p>1 つのモデルで行った小さな試験なので、数字はまだ出していません。</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="pricing" aria-labelledby="pricing-h">
+    <div class="wrap">
+      <h2 id="pricing-h" class="knot">価格</h2>
+      <p class="price-intro prose">まずは無料で。足りなくなったら、一度払えば済みます。</p>
+      <div class="table-wrap">
+        <table class="plans" role="table">
+          <caption class="sr">Free と Pro の比較</caption>
+          <thead role="rowgroup">
+            <tr role="row">
+              <td role="cell" class="corner"></td>
+              <th role="columnheader" scope="col" class="plan"><span class="plan-name">Free</span><span class="price">0 円</span></th>
+              <th role="columnheader" scope="col" class="plan pro"><span class="plan-name">Pro</span><span class="price">5,000 円<small>買い切り</small></span></th>
+            </tr>
+          </thead>
+          <tbody role="rowgroup">
+            <tr role="row"><th role="rowheader" scope="row"><a href="#commercial">使える場面</a></th><td role="cell">個人の非商用のみ</td><td role="cell" class="pro">仕事・商用にも</td></tr>
+            <tr role="row"><th role="rowheader" scope="row">プロジェクト数</th><td role="cell">3</td><td role="cell" class="pro">無制限</td></tr>
+            <tr role="row"><th role="rowheader" scope="row">マインドマップ、ハイライトからの枝分かれ、埋め込み、コメント、進み具合</th><td role="cell"><span class="yes" aria-hidden="true">✓</span><span class="sr">あり</span></td><td role="cell" class="pro"><span class="yes" aria-hidden="true">✓</span><span class="sr">あり</span></td></tr>
+            <tr role="row"><th role="rowheader" scope="row">AI エージェント用の MCP サーバー</th><td role="cell"><span class="yes" aria-hidden="true">✓</span><span class="sr">あり</span></td><td role="cell" class="pro"><span class="yes" aria-hidden="true">✓</span><span class="sr">あり</span></td></tr>
+            <tr role="row"><th role="rowheader" scope="row">PNG、PDF、ZIP への書き出し</th><td role="cell"><span class="yes" aria-hidden="true">✓</span><span class="sr">あり</span></td><td role="cell" class="pro"><span class="yes" aria-hidden="true">✓</span><span class="sr">あり</span></td></tr>
+            <tr role="row"><th role="rowheader" scope="row">版の保存と Git の履歴の閲覧</th><td role="cell"><span class="yes" aria-hidden="true">✓</span><span class="sr">あり</span></td><td role="cell" class="pro"><span class="yes" aria-hidden="true">✓</span><span class="sr">あり</span></td></tr>
+            <tr role="row"><th role="rowheader" scope="row">前の版に戻す</th><td role="cell"><span class="no" aria-hidden="true">–</span><span class="sr">なし</span></td><td role="cell" class="pro"><span class="yes" aria-hidden="true">✓</span><span class="sr">あり</span></td></tr>
+            <tr role="row"><th role="rowheader" scope="row">GitHub やファイルサーバーで共有<span class="note">push、pull、同期、clone</span></th><td role="cell"><span class="no" aria-hidden="true">–</span><span class="sr">なし</span></td><td role="cell" class="pro"><span class="yes" aria-hidden="true">✓</span><span class="sr">あり</span></td></tr>
+            <tr role="row"><th role="rowheader" scope="row">同じネットワークの別の端末から開く<span class="note">たとえば同じ Wi-Fi の iPhone から</span></th><td role="cell"><span class="no" aria-hidden="true">–</span><span class="sr">なし</span></td><td role="cell" class="pro"><span class="yes" aria-hidden="true">✓</span><span class="sr">あり</span></td></tr>
+            <tr role="row"><th role="rowheader" scope="row">アップデート</th><td role="cell"></td><td role="cell" class="pro">1 年分つき<span class="note">その間に出た版はずっと使えます</span></td></tr>
+            <tr role="row"><th role="rowheader" scope="row">使えるパソコン</th><td role="cell"></td><td role="cell" class="pro">自分のパソコン 3 台まで</td></tr>
+          </tbody>
+          <tfoot role="rowgroup">
+            <tr role="row">
+              <td role="cell"></td>
+              <td role="cell"><a class="btn quiet" href="#pricing" data-link="mac">Mac 版をダウンロード</a><span class="note"><a href="#pricing" data-link="windows">Windows 版はこちら</a></span></td>
+              <td role="cell" class="pro"><a class="btn" href="#pricing" data-link="buy">Pro を買う（5,000 円）</a><span class="note">14 日以内なら、理由を問わず返金します。</span></td>
+            </tr>
+          </tfoot>
+        </table>
+      </div>
+      <p class="after-table">Free で 3 つを超えると、古いプロジェクトは読み取り専用で開きます。読むことと書き出すことは、どのプロジェクトでもできます。</p>
+    </div>
+  </section>
+
+  <section id="faq" aria-labelledby="faq-h">
+    <div class="wrap">
+      <h2 id="faq-h" class="knot">よくある質問</h2>
+      <div class="faq">
+        <details>
+          <summary>データはどこに保存されますか？</summary>
+          <div class="ans prose">
+            <p>あなたのパソコンの中の、自分で開けるフォルダです。Mac は <code>~/Bonsai</code>、Windows は <code>%USERPROFILE%\Bonsai</code>。プロジェクトごとに JSON ファイルが入った Git のリポジトリになっています。GitHub やファイルサーバーで共有した場合は、その共有先にも置かれます。</p>
+            <p>マップを預かるサーバーは運営していません。アプリが外と通信するのは、Pro のライセンスの有効化と確認、アップデートの確認のときだけです。</p>
+          </div>
+        </details>
+        <details>
+          <summary>オフラインでも使えますか？</summary>
+          <div class="ans prose">
+            <p>使えます。Bonsai はパソコンの中で動きます。リンクを貼ったときのプレビューだけは、ネットワークが要ります。</p>
+            <p>Pro は最初に一度だけオンラインで有効にします。その後は 30 日ごとにライセンスを確認し、オフラインのときは 14 日まで待ちます。それでも確認できなければ Free の範囲に戻りますが、プロジェクトには手を付けません。</p>
+          </div>
+        </details>
+        <details id="commercial">
+          <summary>仕事で使えますか？</summary>
+          <div class="ans prose">
+            <p>仕事や収益を得る活動に使うときは、Pro が必要です。Free は、個人が営利を目的とせずに使う場合（趣味、個人の学習、学生の学業）に限ります。</p>
+            <p>次のような使い方は商用利用にあたります。会社や団体の業務、受託やフリーランスの仕事、有料のサービス・講座・コンテンツを作るための利用です。仕事で使えるかを確かめるための試用は、Free で 30 日まで構いません。</p>
+          </div>
+        </details>
+        <details>
+          <summary>Pro は何台のパソコンで使えますか？</summary>
+          <div class="ans prose"><p>1 つのライセンスで、自分のパソコン 3 台まで使えます。Mac と Windows は混ぜても構いません。</p></div>
+        </details>
+        <details>
+          <summary>「アップデート 1 年分」とは？</summary>
+          <div class="ans prose">
+            <p>買ってから 1 年の間に出た版は、すべて受け取って使い続けられます。1 年が過ぎても、手元の版はそのまま動きます。それより後に出る版は含まれません。</p>
+          </div>
+        </details>
+        <details>
+          <summary>返金できますか？</summary>
+          <div class="ans prose">
+            <p>できます。買ってから 14 日以内なら、理由を問わず全額を返金します。購入時のメールアドレスを添えて<a href="#faq" data-link="support">メールでご連絡</a>ください。ライセンスキーは使えなくなり、Bonsai は Free に戻ります。プロジェクトはそのまま残ります。詳しくは<a href="legal/refund.html">返金ポリシー</a>をご覧ください。</p>
+          </div>
+        </details>
+        <details>
+          <summary>Claude Code や Codex とはどうつなぎますか？</summary>
+          <div class="ans prose">
+            <p>MCP サーバー <code>bonsai-mind-mcp</code> を一度登録します。Mac の Claude Code なら:</p>
+<pre class="cmd" tabindex="0">claude mcp add --scope user bonsai-mind-mcp -- \
+  /Applications/Bonsai.app/Contents/MacOS/bonsai-server mcp</pre>
+            <p>Windows では PowerShell で:</p>
+<pre class="cmd" tabindex="0">claude mcp add --scope user bonsai-mind-mcp -- `
+  "$env:LOCALAPPDATA\Programs\Bonsai\app\bonsai-server.exe" mcp</pre>
+            <p>Codex などほかの MCP クライアントでは、<code>bonsai-mind-mcp</code> という名前の stdio サーバーとして、同じ <code>bonsai-server mcp</code> を登録してください。</p>
+          </div>
+        </details>
+        <details>
+          <summary>リアルタイムの共同編集はできますか？</summary>
+          <div class="ans prose">
+            <p>できません。共有は Git を通して行い、一人ずつ保存して同期します。2 人が同じノードを変えたときは、どちらを残すかを Bonsai が尋ね、残りは自動でまとめます。</p>
+          </div>
+        </details>
+        <details>
+          <summary>Bonsai に AI は入っていますか？</summary>
+          <div class="ans prose"><p>入っていません。Claude Code や Codex など、いま使っているエージェントと MCP でつながります。Bonsai が自分で AI を呼ぶことはありません。</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section id="get" class="closing" aria-labelledby="closing-h">
+    <div class="wrap">
+      <h2 id="closing-h" class="knot">最初のノードを、ひとつ。</h2>
+      <div class="actions">
+        <a class="btn" href="#pricing" data-link="mac">Mac 版をダウンロード</a>
+        <a class="btn quiet" href="#pricing" data-link="windows">Windows 版をダウンロード</a>
+      </div>
+      <p class="micro">個人の非商用なら 3 プロジェクトまで無料。アカウント登録は要りません。</p>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <span class="fbrand"><img src="../assets/icon/favicon.svg" alt="" width="24" height="24">Bonsai</span>
+    <ul aria-label="規約など">
+      <li><a href="legal/terms.html">利用規約</a></li>
+      <li><a href="legal/privacy.html">プライバシーポリシー</a></li>
+      <li><a href="legal/refund.html">返金ポリシー</a></li>
+      <li><a href="legal/commercial-disclosure.html">特定商取引法に基づく表記</a></li>
+      <li><a href="#faq" data-link="support">お問い合わせ</a></li>
+      <li><a href="../" hreflang="en" lang="en">English</a></li>
+    </ul>
+    <p class="copy">© 2026 Bonsai. 日本の個人開発者がつくっています。</p>
+  </div>
+</footer>
+
+<script src="../assets/js/site.config.js"></script>
+<script src="../assets/js/site.js"></script>
+</body>
+</html>
