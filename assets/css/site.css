@@ -162,8 +162,22 @@ p { margin: 16px 0 0; }
 .shot img { border-radius: 10px; border: 1px solid var(--rule); background: var(--node); }
 .shot figcaption { font-size: 14px; color: var(--muted); margin-top: 10px; }
 .shot.narrow { max-width: 360px; }
+/* 実アプリの録画（site.js が、動きを減らす設定でなければ画面に入ったときだけ再生する） */
+.shot.demo + .shot.demo { margin-top: 30px; }
+.demo-frame { position: relative; }
+.demo-video { display: block; width: 100%; height: auto; aspect-ratio: 1280 / 800; border-radius: 10px; border: 1px solid var(--rule); background: var(--node); }
+.demo-toggle {
+  position: absolute; right: 10px; bottom: 10px; padding: 6px 12px; border-radius: 999px;
+  border: 1px solid var(--rule); background: rgba(255, 255, 255, .92); color: var(--sumi);
+  font: 600 13px/1.2 var(--sans); cursor: pointer; box-shadow: 0 1px 3px rgba(35, 39, 42, .12);
+}
+.demo-toggle:hover { background: #fff; }
+@media (max-width: 720px) { .demo-toggle { right: 6px; bottom: 6px; padding: 4px 9px; font-size: 12px; } }
 
 .feature.flip .text { padding-top: 0; }
+/* 文章の下に、広い録画を置く（Git の録画は右のパネルまで入るので、字が読める幅にする） */
+.feature.stack { grid-template-columns: minmax(0, 1fr); gap: 30px; }
+.feature.stack .media { max-width: 980px; margin-top: 0; }
 
 pre.cmd {
   margin: 22px 0 0; padding: 16px 18px; border-radius: 10px; overflow-x: auto;

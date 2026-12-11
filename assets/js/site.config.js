@@ -7,6 +7,8 @@ window.BONSAI_SITE = {
   downloadWindows: '',
   // Pro の購入（Polar の決済リンク）
   buyPro: '',
+  // Pro の2週間無料体験（Polar の0円の体験用商品の決済リンク）
+  trialPro: '',
   // 問い合わせ先（mailto: に使う）。空のままなら、リンクは「よくある質問」へ飛ぶ
   supportEmail: '',
 };

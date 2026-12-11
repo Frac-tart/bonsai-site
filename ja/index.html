@@ -78,8 +78,21 @@
         <p>メモはプレーンテキストでも Markdown でも書けて、コードブロックも使えます。YouTube やウェブのリンクを貼ったり、PDF やスライド、画像を落としたりすれば、ノードの中に収まります。</p>
       </div>
       <div class="media">
-        <figure class="shot">
-          <img src="../assets/img/branch-1200.webp" srcset="../assets/img/branch-700.webp 700w, ../assets/img/branch-1200.webp 1200w" sizes="(max-width: 1100px) 100vw, 640px" width="1200" height="855" loading="lazy" decoding="async" alt="Merge approach というノードに、2 か所のハイライト。黄色のハイライトから、How rare? Check the beta logs という子ノードへ線が伸びている。隣には灰色の取りやめた案と、Important の印が付いた決定のノード。">
+        <figure class="shot demo">
+          <div class="demo-frame">
+            <video class="demo-video" muted loop playsinline controls preload="metadata" width="1280" height="800" poster="../assets/video/tree-poster.webp" aria-label="Bonsai の画面の録画（英語表示）。Field Notes 2.5 launch というノードだけのマップで、Tab で子の Beta feedback、Enter で Sync fixes を足す。Sync fixes の下に Conflict picker と Sync queue、続けて 1 段目に Release notes と Launch day が加わり、枝は自動で整列する。">
+              <source src="../assets/video/tree.mp4" type="video/mp4">
+            </video>
+          </div>
+          <figcaption>Tab で子、Enter で兄弟。並びは自動で整う。</figcaption>
+        </figure>
+        <figure class="shot demo">
+          <div class="demo-frame">
+            <video class="demo-video" muted loop playsinline controls preload="metadata" width="1280" height="800" poster="../assets/video/highlight-poster.webp" aria-label="Bonsai の画面の録画（英語表示）。Open questions というノードの本文で attachments over 100 MB という語句を選び、Branch を押す。語句が黄色のハイライトになり、そこから線が伸びた先に子ノードができて、Upload large files later と名前を打つ。">
+              <source src="../assets/video/highlight.mp4" type="video/mp4">
+            </video>
+          </div>
+          <figcaption>語句を選んで Branch。できたノードは、その語句とつながったまま残る。</figcaption>
         </figure>
       </div>
     </div>
@@ -89,14 +102,19 @@
     <div class="wrap">
       <h2 id="history-h" class="knot">保存するたび、足あとが残る</h2>
     </div>
-    <div class="wrap feature flip">
+    <div class="wrap feature stack">
       <div class="text prose">
         <p>プロジェクトの中身は、ただの JSON ファイルが入ったフォルダです。そのフォルダが、そのまま Git のリポジトリになっています。メッセージを付けて保存すれば、誰がいつ何を変えたかを後からたどれます。火曜日に取りやめた案も、それを置き換えた保存の一つ前に残っています。</p>
         <p>Pro なら、GitHub やファイルサーバーを通してプロジェクトを共有でき、前の版にも戻せます。戻す操作は新しい保存として記録されるので、履歴は消えません。</p>
       </div>
       <div class="media">
-        <figure class="shot narrow">
-          <img src="../assets/img/history-720.webp" width="680" height="1120" loading="lazy" decoding="async" alt="Git タブ（英語表示）。2 人による 6 つの保存が並ぶ。Start the offline sync plan から、Switch to last-write-wins per note with a conflict picker、Add tasks for the conflict picker まで。">
+        <figure class="shot demo">
+          <div class="demo-frame">
+            <video class="demo-video" muted loop playsinline controls preload="metadata" width="1280" height="800" poster="../assets/video/git-poster.webp" aria-label="Bonsai の画面の録画（英語表示、Git タブを開いた状態）。Dropped: CRDT library というノードを消し、Remove the dropped CRDT plan という版として保存すると、履歴のいちばん上に積まれる。続けてその前の版を開いて Restore を押すと、消したノードが戻り、戻したことも新しい版として履歴に加わる。">
+              <source src="../assets/video/git.mp4" type="video/mp4">
+            </video>
+          </div>
+          <figcaption>ノードを消して版を保存し、ひとつ前の版に戻す。ノードは戻り、戻したことも履歴に残る。</figcaption>
         </figure>
       </div>
     </div>
@@ -176,7 +194,7 @@ claude mcp add --scope user bonsai-mind-mcp -- \
             <tr role="row">
               <td role="cell"></td>
               <td role="cell"><a class="btn quiet" href="#pricing" data-link="mac">Mac 版をダウンロード</a><span class="note"><a href="#pricing" data-link="windows">Windows 版はこちら</a></span></td>
-              <td role="cell" class="pro"><a class="btn" href="#pricing" data-link="buy">Pro を買う（5,000 円）</a><span class="note">買い切りです。返金はできないので、先に Free でお試しください。</span></td>
+              <td role="cell" class="pro"><a class="btn" href="#pricing" data-link="buy">Pro を買う（5,000 円）</a><span class="note"><a href="#pricing" data-link="trial">Pro を2週間無料で試す</a></span><span class="note">買い切りです。返金はできないので、先にお試しください。</span></td>
             </tr>
           </tfoot>
         </table>

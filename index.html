@@ -78,8 +78,21 @@
         <p>Notes take plain text or Markdown, code blocks included. Paste a YouTube or web link, or drop in a PDF, a slide deck or an image, and it sits inside the node.</p>
       </div>
       <div class="media">
-        <figure class="shot">
-          <img src="assets/img/branch-1200.webp" srcset="assets/img/branch-700.webp 700w, assets/img/branch-1200.webp 1200w" sizes="(max-width: 1100px) 100vw, 640px" width="1200" height="855" loading="lazy" decoding="async" alt="A node called Merge approach with two highlighted phrases. A line runs from the yellow highlight to a child node, How rare? Check the beta logs. Beside it, a dropped plan in grey and a decision node marked Important.">
+        <figure class="shot demo">
+          <div class="demo-frame">
+            <video class="demo-video" muted loop playsinline controls preload="metadata" width="1280" height="800" poster="assets/video/tree-poster.webp" aria-label="Screen recording of the Bonsai app. On a map with one node, Field Notes 2.5 launch, Tab adds the child Beta feedback and Enter adds Sync fixes. Under Sync fixes come Conflict picker and Sync queue, then Release notes and Launch day join the first level. Bonsai lines the branches up on its own.">
+              <source src="assets/video/tree.mp4" type="video/mp4">
+            </video>
+          </div>
+          <figcaption>Tab adds a child, Enter adds a sibling. The layout keeps up.</figcaption>
+        </figure>
+        <figure class="shot demo">
+          <div class="demo-frame">
+            <video class="demo-video" muted loop playsinline controls preload="metadata" width="1280" height="800" poster="assets/video/highlight-poster.webp" aria-label="Screen recording of the Bonsai app. In the node Open questions, the phrase attachments over 100 MB is selected and Branch is clicked. The phrase turns into a yellow highlight, and a line runs from it to a new child node, named Upload large files later.">
+              <source src="assets/video/highlight.mp4" type="video/mp4">
+            </video>
+          </div>
+          <figcaption>Select a phrase and click Branch. The new node stays tied to those words.</figcaption>
         </figure>
       </div>
     </div>
@@ -89,14 +102,19 @@
     <div class="wrap">
       <h2 id="history-h" class="knot">Every save leaves a trail</h2>
     </div>
-    <div class="wrap feature flip">
+    <div class="wrap feature stack">
       <div class="text prose">
         <p>A project is a folder of plain JSON files, and that folder is a Git repository. Save a version with a message, then read back through who changed what, and when. The plan you dropped on Tuesday is still in the history, one commit before the one that replaced it.</p>
         <p>With Pro, share a project through GitHub or a file server, and restore an earlier version. A restore is a new commit, so nothing in the history is lost.</p>
       </div>
       <div class="media">
-        <figure class="shot narrow">
-          <img src="assets/img/history-720.webp" width="680" height="1120" loading="lazy" decoding="async" alt="The Git tab. Six commits by two people, from Start the offline sync plan to Switch to last-write-wins per note with a conflict picker and Add tasks for the conflict picker.">
+        <figure class="shot demo">
+          <div class="demo-frame">
+            <video class="demo-video" muted loop playsinline controls preload="metadata" width="1280" height="800" poster="assets/video/git-poster.webp" aria-label="Screen recording of the Bonsai app with the Git tab open. The node Dropped: CRDT library is deleted and saved as a version called Remove the dropped CRDT plan, which appears at the top of the history. Then the version before it is opened and restored. The deleted node comes back, and the restore is added to the history as a new entry.">
+              <source src="assets/video/git.mp4" type="video/mp4">
+            </video>
+          </div>
+          <figcaption>Delete a node and save a version. Then restore the one before it: the node comes back, and the restore is a new entry in the history.</figcaption>
         </figure>
       </div>
     </div>
@@ -176,7 +194,7 @@ claude mcp add --scope user bonsai-mind-mcp -- \
             <tr role="row">
               <td role="cell"></td>
               <td role="cell"><a class="btn quiet" href="#pricing" data-link="mac">Download for Mac</a><span class="note"><a href="#pricing" data-link="windows">or for Windows</a></span></td>
-              <td role="cell" class="pro"><a class="btn" href="#pricing" data-link="buy">Buy Pro, ¥5,000</a><span class="note">One-time payment. No refunds, so try Free first.</span></td>
+              <td role="cell" class="pro"><a class="btn" href="#pricing" data-link="buy">Buy Pro, ¥5,000</a><span class="note"><a href="#pricing" data-link="trial">Try Pro free for 2 weeks</a></span><span class="note">One-time payment. No refunds, so try it first.</span></td>
             </tr>
           </tfoot>
         </table>

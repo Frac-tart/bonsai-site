@@ -1,10 +1,11 @@
 // 最小の JS。無くてもページは読める。
 // 1) site.config.js のリンク先を [data-link] に入れる  2) 冒頭のハイライトから子ノードへの線を引く
+// 3) 実アプリの録画（video.demo-video）を、画面に入ったときだけ再生する
 (function () {
   var d = document, cfg = window.BONSAI_SITE || {};
   d.documentElement.classList.add('js');
 
-  var map = { mac: cfg.downloadMac, windows: cfg.downloadWindows, buy: cfg.buyPro };
+  var map = { mac: cfg.downloadMac, windows: cfg.downloadWindows, buy: cfg.buyPro, trial: cfg.trialPro };
   d.querySelectorAll('[data-link]').forEach(function (a) {
     var k = a.getAttribute('data-link');
     if (k === 'support') { if (cfg.supportEmail) a.href = 'mailto:' + cfg.supportEmail; return; }
@@ -41,4 +42,34 @@
   draw();
   if (d.fonts && d.fonts.ready) d.fonts.ready.then(draw);
   var t; window.addEventListener('resize', function () { clearTimeout(t); t = setTimeout(draw, 60); });
+})();
+
+(function () {
+  // 自動再生の属性は付けず、ここで再生する。動きを減らす設定のときは止めたまま（poster の静止画）にし、
+  // 画面の外では止める。どちらも右下のボタンで再生・一時停止できる。JS が無いときは video の controls のまま。
+  var d = document, vids = d.querySelectorAll('video.demo-video');
+  if (!vids.length) return;
+  var ja = (d.documentElement.lang || '').indexOf('ja') === 0;
+  var L = ja ? { pause: '一時停止', play: '再生' } : { pause: 'Pause', play: 'Play' };
+  var mq = window.matchMedia ? window.matchMedia('(prefers-reduced-motion: reduce)') : null;
+  var reduce = function () { return !!(mq && mq.matches); };
+  var io = 'IntersectionObserver' in window ? new IntersectionObserver(function (es) {
+    es.forEach(function (e) { e.target._vis = e.isIntersecting; e.target._update(); });
+  }, { threshold: 0.25 }) : null;
+  vids.forEach(function (v) {
+    v.removeAttribute('controls'); v.muted = true;
+    var btn = d.createElement('button'); btn.type = 'button'; btn.className = 'demo-toggle';
+    v.parentNode.appendChild(btn);
+    var fc = v.closest('figure') && v.closest('figure').querySelector('figcaption'), cap = fc ? fc.textContent.trim() : '';
+    v._off = reduce(); v._vis = !io;
+    v._update = function () {
+      if (v._vis && !v._off) { var p = v.play(); if (p && p.catch) p.catch(function () {}); } else v.pause();
+      btn.textContent = v._off ? L.play : L.pause;
+      if (cap) btn.setAttribute('aria-label', btn.textContent + ': ' + cap);
+    };
+    btn.addEventListener('click', function () { v._off = !v._off; v._update(); });
+    if (io) io.observe(v);
+    v._update();
+  });
+  if (mq && mq.addEventListener) mq.addEventListener('change', function () { vids.forEach(function (v) { v._off = reduce(); v._update(); }); });
 })();
