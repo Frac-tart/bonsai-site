@@ -5,7 +5,8 @@
   var d = document, cfg = window.BONSAI_SITE || {};
   d.documentElement.classList.add('js');
 
-  var map = { mac: cfg.downloadMac, windows: cfg.downloadWindows, buy: cfg.buyPro, trial: cfg.trialPro };
+  // data-link の名前 → site.config.js の値。空の値のボタンは「準備中」になる
+  var map = { mac: cfg.downloadMac, windows: cfg.downloadWindows, web: cfg.openWeb, desktop: cfg.buyDesktop, ios: cfg.appStore };
   d.querySelectorAll('[data-link]').forEach(function (a) {
     var k = a.getAttribute('data-link');
     if (k === 'support') { if (cfg.supportEmail) a.href = 'mailto:' + cfg.supportEmail; return; }

@@ -268,6 +268,7 @@ footer .copy { width: 100%; color: var(--muted); margin: 0; }
   .wrap { padding: 0 20px 0 var(--gutter); }
   .top nav .hide-s { display: none; }
   .top nav { gap: 16px; }
+  .brand, .top nav a { white-space: nowrap; }
   .brand { margin-left: calc(var(--trunk) - var(--gutter) - 6px); }
   .hero { padding-top: 44px; }
   h1 { font-size: 50px; }
@@ -347,3 +348,40 @@ footer .copy { width: 100%; color: var(--muted); margin: 0; }
   .plans tfoot .note { font-size: 13px; }
   .after-table { font-size: 15px; }
 }
+
+/* ---- 2026-12-17 追加: 機能の節の小見出し、3列の料金表、商用ライセンス ---- */
+.feature .text h3 { margin-top: 30px; }
+.feature .text h3 + p { margin-top: 6px; }
+.feature.solo { grid-template-columns: minmax(0, 1fr); }
+
+/* 料金表（3列: デスクトップ版・Web 版・iPhone/iPad 版） */
+.plans .plan-sub { display: block; font: 500 14.5px/1.3 var(--sans); color: var(--muted); margin-top: 4px; }
+.plans-3 { font-size: 16px; }
+.plans-3 thead th.plan { width: 20%; }
+.plans-3 .price { font-size: 28px; }
+.table-wrap:has(.plans-3) { max-width: 1040px; }
+@media (min-width: 721px) { .plans-3 tbody th[scope="row"] { width: 34%; } }
+
+/* 商用ライセンス（表の下に1つだけ置く。カードではなく、上下の罫線で区切る） */
+.license { margin-top: 48px; max-width: 1040px; display: grid; grid-template-columns: minmax(0, 4fr) minmax(0, 7fr); gap: 40px; border-top: 1.5px solid var(--sumi); padding-top: 24px; }
+.license h3 { font: 700 22px/1.2 var(--round); margin: 0; }
+.license-price { font: 800 34px/1.1 var(--round); margin: 8px 0 0; letter-spacing: -.01em; }
+.license-price small { display: block; font: 500 15px/1.3 var(--sans); color: var(--muted); letter-spacing: 0; margin-top: 6px; }
+.license .prose p:first-child { margin-top: 0; }
+.license .actions { margin-top: 22px; }
+.license:target { background: rgba(255, 228, 107, .25); border-radius: 6px; }
+
+@media (max-width: 720px) {
+  .plans-3 tr { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+  .plans-3 thead th.plan { width: auto; padding: 10px 4px; }
+  .plans-3 .plan-name { font-size: 14px; }
+  .plans-3 .plan-sub { font-size: 11.5px; margin-top: 2px; }
+  .plans-3 .price { font-size: 18px; }
+  .plans-3 tbody td { padding: 4px 6px 12px; font-size: 13.5px; overflow-wrap: anywhere; }
+  .plans-3 tfoot td { padding: 14px 4px 16px; }
+  .plans-3 .btn { font-size: 13.5px; padding: 8px 6px; min-height: 40px; }
+  .plans-3 tfoot .note { font-size: 12px; }
+  .license { grid-template-columns: minmax(0, 1fr); gap: 14px; }
+  .license-price { font-size: 28px; }
+}
+.feature .media .shot + .shot { margin-top: 30px; }
