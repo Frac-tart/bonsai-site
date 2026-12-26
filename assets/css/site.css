@@ -385,3 +385,51 @@ footer .copy { width: 100%; color: var(--muted); margin: 0; }
   .license-price { font-size: 28px; }
 }
 .feature .media .shot + .shot { margin-top: 30px; }
+
+/* 紹介動画（音つき。押したときだけ読み込む） */
+.promo-video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 12px; border: 1px solid var(--rule); background: #0c0b0a; }
+
+/* ---- はじめて開いたときの紹介動画（intro.js） ---- */
+html.intro-open { overflow: hidden; }
+.intro-open .hero * { animation-play-state: paused !important; } /* 冒頭の動きは、動画を閉じてから始める */
+.intro { position: fixed; inset: 0; width: 100%; height: 100%; max-width: none; max-height: none; margin: 0; padding: 0; border: 0; background: #0c0b0a; overflow: hidden; transition: opacity .35s ease-out; }
+.intro::backdrop { background: none; }
+.intro.is-leaving { opacity: 0; pointer-events: none; }
+.intro video { display: block; width: 100%; height: 100%; object-fit: contain; }
+.intro-bar { position: absolute; left: 0; right: 0; bottom: 0; display: flex; justify-content: flex-end; gap: 10px; padding: 20px max(20px, env(safe-area-inset-right)) max(20px, env(safe-area-inset-bottom)) max(20px, env(safe-area-inset-left)); }
+.intro-bar button { min-height: 44px; padding: 0 18px; border-radius: 999px; border: 1px solid rgba(255, 255, 255, .35); background: rgba(12, 11, 10, .72); color: #fff; font: 600 15px/1.2 var(--sans); cursor: pointer; }
+.intro-bar button.intro-sound { background: #fff; color: var(--sumi); border-color: #fff; }
+.intro-bar button:focus-visible { outline-color: var(--leaf); }
+@media (hover: hover) { .intro-bar button:hover { background: rgba(60, 58, 54, .9); } .intro-bar button.intro-sound:hover { background: #E4E7E0; } }
+@media (max-width: 720px) { .intro-bar { justify-content: center; } }
+@media (prefers-reduced-motion: reduce) { .intro { transition: none; } }
+
+/* ---- 2026-12-26 追加: スマホの読みやすさ ---- */
+/* 見出しは <wbr> を入れた文節の切れ目でだけ折り返す */
+:lang(ja) h2 { word-break: keep-all; overflow-wrap: anywhere; }
+.plan-tabs { display: none; }
+@media (max-width: 720px) {
+  pre.cmd { white-space: pre-wrap; overflow-wrap: anywhere; }
+  /* 料金表: 上のボタンで選んだ1つのプランだけを「項目 | 値」で見せる（site.js が付ける。JS が無いときは3列のまま） */
+  .plan-tabs { display: flex; gap: 4px; position: sticky; top: 0; z-index: 3; margin: 0 -6px; padding: 8px 6px; background: var(--paper); }
+  .plan-tabs button { flex: 1 1 auto; min-height: 44px; padding: 6px 8px; border: 1.5px solid var(--rule); border-radius: 10px; background: var(--node); color: var(--sumi); font: 700 14px/1.25 var(--round); cursor: pointer; }
+  .plan-tabs button[aria-pressed="true"] { background: var(--moss); border-color: var(--moss); color: #fff; }
+  .plans.has-tabs tr { grid-template-columns: minmax(0, 6fr) minmax(0, 5fr); }
+  .plans.has-tabs tr > :nth-child(n+2) { display: none; }
+  .plans.has-tabs[data-plan="1"] tr > :nth-child(2),
+  .plans.has-tabs[data-plan="2"] tr > :nth-child(3),
+  .plans.has-tabs[data-plan="3"] tr > :nth-child(4) { display: block; }
+  .plans.has-tabs .pro { background: none; }
+  .plans.has-tabs thead { position: static; box-shadow: none; background: none; }
+  .plans.has-tabs thead th.plan { grid-column: 1 / -1; padding: 12px 0 14px; text-align: left; }
+  .plans.has-tabs .plan-name { display: none; } /* 名前は上のボタンに出ている */
+  .plans.has-tabs .plan-sub { font-size: 15px; }
+  .plans.has-tabs .price { font-size: 28px; margin-top: 6px; }
+  .plans.has-tabs tbody th { grid-column: 1; padding: 14px 14px 14px 0; font-size: 15px; line-height: 1.6; }
+  .plans.has-tabs tbody td { padding: 14px 0; text-align: left; font-size: 16px; line-height: 1.6; }
+  .plans.has-tabs tbody th .note, .plans.has-tabs tbody td .note { font-size: 14px; line-height: 1.6; }
+  .plans.has-tabs .yes, .plans.has-tabs .no { font-size: 21px; line-height: 1.2; }
+  .plans.has-tabs tfoot td { grid-column: 1 / -1; padding: 18px 0 8px; }
+  .plans.has-tabs .btn { font-size: 17px; min-height: 48px; }
+  .plans.has-tabs tfoot .note { font-size: 15px; }
+}

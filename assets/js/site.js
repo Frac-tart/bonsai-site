@@ -74,3 +74,18 @@
   });
   if (mq && mq.addEventListener) mq.addEventListener('change', function () { vids.forEach(function (v) { v._off = reduce(); v._update(); }); });
 })();
+
+(function () {
+  // 料金表（スマホ）: プランの名前のボタンを作り、選んだ列だけを見せる。広い画面では CSS がボタンを隠し、表をそのまま出す
+  var d = document, ja = (d.documentElement.lang || '').indexOf('ja') === 0;
+  d.querySelectorAll('table.plans-3').forEach(function (t) {
+    var bar = d.createElement('div'), btns = [];
+    bar.className = 'plan-tabs'; bar.setAttribute('role', 'group'); bar.setAttribute('aria-label', ja ? '見るプランを選ぶ' : 'Choose a plan to view');
+    function show(n) { t.setAttribute('data-plan', n); btns.forEach(function (b, i) { b.setAttribute('aria-pressed', i + 1 === n ? 'true' : 'false'); }); }
+    t.querySelectorAll('thead .plan-name').forEach(function (p, i) {
+      var b = d.createElement('button'); b.type = 'button'; b.textContent = p.textContent;
+      b.addEventListener('click', function () { show(i + 1); }); btns.push(b); bar.appendChild(b);
+    });
+    t.parentNode.insertBefore(bar, t); t.classList.add('has-tabs'); show(1);
+  });
+})();

@@ -25,10 +25,11 @@
 <link rel="icon" href="../assets/icon/favicon.svg" type="image/svg+xml">
 <link rel="apple-touch-icon" href="../assets/icon/apple-touch-icon.png">
 <link rel="preload" href="../assets/fonts/mplusrounded1c-800-latin.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="../assets/css/site.css">
+<link rel="stylesheet" href="../assets/css/site.css?v=20261226">
 <script>document.documentElement.classList.add('js')</script>
 </head>
 <body>
+<script src="../assets/js/intro.js?v=20261226"></script>
 <a class="skip" href="#main">本文へ移動</a>
 
 <header class="top">
@@ -67,11 +68,22 @@
     </div>
   </div>
 
-  <!-- プロモ動画を入れるときは、ここに <section id="video"> を置く（README.md の「動画を足すとき」） -->
+  <section id="video" aria-label="紹介動画">
+    <div class="wrap">
+      <figure class="shot promo">
+        <video class="promo-video" controls playsinline preload="none" width="1920" height="1080" poster="../assets/video/pv-ja-poster.webp" aria-label="Bonsai-mind の紹介動画（日本語の音声つき、2分16秒）">
+          <source src="../assets/video/pv-ja-av1.mp4" type='video/mp4; codecs="av01.0.08M.10, mp4a.40.2"'>
+          <source src="../assets/video/pv-ja.mp4" type="video/mp4">
+          <a href="../assets/video/pv-ja.mp4">紹介動画を開く</a>
+        </video>
+        <figcaption>紹介動画（2分16秒、音が出ます）</figcaption>
+      </figure>
+    </div>
+  </section>
 
   <section id="shape" aria-labelledby="shape-h">
     <div class="wrap">
-      <h2 id="shape-h" class="knot">引っかかった一語から、次の枝へ</h2>
+      <h2 id="shape-h" class="knot">引っかかった<wbr>一語から、<wbr>次の枝へ</h2>
     </div>
     <div class="wrap feature">
       <div class="text prose">
@@ -102,7 +114,7 @@
 
   <section id="study" aria-labelledby="study-h">
     <div class="wrap">
-      <h2 id="study-h" class="knot">描いた地図で、覚える</h2>
+      <h2 id="study-h" class="knot">描いた地図で、<wbr>覚える</h2>
     </div>
     <div class="wrap feature">
       <div class="text prose">
@@ -126,7 +138,7 @@
 
   <section id="history" aria-labelledby="history-h">
     <div class="wrap">
-      <h2 id="history-h" class="knot">保存するたび、足あとが残る</h2>
+      <h2 id="history-h" class="knot">保存するたび、<wbr>足あとが<wbr>残る</h2>
     </div>
     <div class="wrap feature stack">
       <div class="text prose">
@@ -148,7 +160,7 @@
 
   <section id="ask" aria-labelledby="ask-h">
     <div class="wrap">
-      <h2 id="ask-h" class="knot">マップ全体について、AI に聞く</h2>
+      <h2 id="ask-h" class="knot">マップ全体について、<wbr>AI&nbsp;に聞く</h2>
     </div>
     <div class="wrap feature solo">
       <div class="text prose">
@@ -185,7 +197,7 @@ https://app.bonsai-mind.app/mcp</pre>
   <section id="handoff" aria-labelledby="handoff-h">
     <div class="wrap">
       <div class="prose">
-        <h2 id="handoff-h" class="knot">次の AI に、経緯ごと渡す</h2>
+        <h2 id="handoff-h" class="knot">次の AI に、<wbr>経緯ごと渡す</h2>
         <p>新しく始めた AI のセッションは、それまでの話を何も知りません。プロジェクトを ZIP 1 つに書き出すと、全体の構成、ノードごとの Markdown、コメント、差分つきの Git の履歴がまとめて入ります。その ZIP を渡せば、次のセッションは前の続きから始められます。</p>
       </div>
       <ol class="steps">
@@ -345,7 +357,7 @@ https://app.bonsai-mind.app/mcp</pre>
 
   <section id="get" class="closing" aria-labelledby="closing-h">
     <div class="wrap">
-      <h2 id="closing-h" class="knot">最初のノードを、ひとつ。</h2>
+      <h2 id="closing-h" class="knot">最初のノードを、<wbr>ひとつ。</h2>
       <div class="actions">
         <a class="btn" href="#pricing" data-link="web">Web 版を開く</a>
         <a class="btn quiet" href="#pricing" data-link="mac">Mac 版をダウンロード</a>
@@ -373,6 +385,6 @@ https://app.bonsai-mind.app/mcp</pre>
 </footer>
 
 <script src="../assets/js/site.config.js"></script>
-<script src="../assets/js/site.js"></script>
+<script src="../assets/js/site.js?v=20261226"></script>
 </body>
 </html>
