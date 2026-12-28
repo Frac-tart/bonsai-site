@@ -166,6 +166,8 @@ p { margin: 16px 0 0; }
 .shot.demo + .shot.demo { margin-top: 30px; }
 .demo-frame { position: relative; }
 .demo-video { display: block; width: 100%; height: auto; aspect-ratio: 1280 / 800; border-radius: 10px; border: 1px solid var(--rule); background: var(--node); }
+/* 紹介動画（音つき。押したときだけ読み込む） */
+.promo-video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 12px; border: 1px solid var(--rule); background: #0c0b0a; }
 .demo-toggle {
   position: absolute; right: 10px; bottom: 10px; padding: 6px 12px; border-radius: 999px;
   border: 1px solid var(--rule); background: rgba(255, 255, 255, .92); color: var(--sumi);
@@ -386,8 +388,23 @@ footer .copy { width: 100%; color: var(--muted); margin: 0; }
 }
 .feature .media .shot + .shot { margin-top: 30px; }
 
-/* 紹介動画（音つき。押したときだけ読み込む） */
-.promo-video { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; border-radius: 12px; border: 1px solid var(--rule); background: #0c0b0a; }
+/* 規約など（tools/build-legal.py で作るページ） */
+.page .legal { max-width: 46em; font-size: 16.5px; overflow-wrap: anywhere; }
+.legal h2 { font: 700 24px/1.4 var(--round); margin: 48px 0 12px; }
+.legal h3 { font: 700 19px/1.4 var(--round); margin: 30px 0 8px; }
+.legal li { margin: 6px 0; }
+.legal blockquote { margin: 20px 0; padding: 2px 18px; background: var(--node); border-radius: 8px; }
+.legal table { width: 100%; border-collapse: collapse; margin: 18px 0; font-size: 15px; line-height: 1.7; }
+.legal th, .legal td { text-align: left; vertical-align: top; padding: 12px 12px 12px 0; border-bottom: 1px solid var(--rule); }
+.legal .cols-2 tbody th { width: 28%; }
+@media (max-width: 720px) {
+  .legal thead { display: none; }
+  .legal tr, .legal tbody th, .legal td { display: block; width: auto; }
+  .legal .cols-2 tbody th { width: auto; }
+  .legal tr { padding: 12px 0; border-bottom: 1px solid var(--rule); }
+  .legal tbody th, .legal td { border: 0; padding: 4px 0; }
+  .legal .cols-4 td::before { content: attr(data-h); display: block; font-size: 13px; color: var(--muted); }
+}
 
 /* ---- はじめて開いたときの紹介動画（intro.js） ---- */
 html.intro-open { overflow: hidden; }

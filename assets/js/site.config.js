@@ -5,12 +5,12 @@ window.BONSAI_SITE = {
   // デスクトップ版のダウンロードの先（例: GitHub Releases や Polar のファイル配布のページ）
   downloadMac: '',
   downloadWindows: '',
-  // Web 版を開く（無料で始めるボタンの先。購入は Web 版のアプリの中から）
-  openWeb: 'https://app.bonsai-mind.app',
-  // デスクトップ版のライセンス（5,000円＋税の買い切り）の購入（Polar の決済リンク）
+  // デスクトップ版のライセンスキーの申し込み先（Polar。ベータの間は0円）
   buyDesktop: '',
   // iPhone・iPad 版（App Store のページ）
   appStore: '',
-  // 問い合わせ先（mailto: に使う）。空のままなら、リンクは「よくある質問」へ飛ぶ
-  supportEmail: '',
+  // 開発の応援（Ko-fi のページ）。空の間は、フッターのリンクを出さない
+  tip: 'https://ko-fi.com/frac_tart',
+  // 問い合わせ先（mailto: に使う）
+  supportEmail: 'support@bonsai-mind.app',
 };

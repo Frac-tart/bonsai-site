@@ -4,7 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Privacy policy | Bonsai-mind</title>
-<meta name="robots" content="noindex">
 <link rel="canonical" href="https://bonsai-mind.app/legal/privacy.html">
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../assets/icon/favicon.svg" type="image/svg+xml">
@@ -18,10 +17,92 @@
   </div>
 </header>
 <main id="main" class="page">
-  <div class="wrap prose">
-    <h1>Privacy policy</h1>
-    <p>Coming soon. This page will be published before Bonsai-mind goes on sale.</p>
-    <p><a href="../">Back to Bonsai-mind</a></p>
+  <div class="wrap prose legal">
+<h1>Privacy policy</h1>
+<p>Effective Date: December 28, 2026<br>Last Updated: December 28, 2026</p>
+<p><strong>Frac-tart</strong>, a sole proprietor residing in Japan ("Developer", "we", or "us"), respects your privacy. This Privacy Policy explains how personal data and technical information are handled when you use the <strong>Bonsai-mind</strong> software (the Desktop Edition for macOS and Windows, including its bundled local MCP server <code>bonsai-mind-mcp</code>, and our official website; collectively, the "Service"), in accordance with Japan's Act on the Protection of Personal Information ("APPI") and, where applicable, the EU General Data Protection Regulation ("GDPR") and similar privacy laws.</p>
+<h2>1. Local-First Principle</h2>
+<p>Bonsai-mind is built <strong>local-first</strong>:</p>
+<ul><li>All mind maps, Markdown notes, attachments, comments, file names, project names, Git histories, and MCP tool arguments you create or open in Bonsai-mind (<strong>User Data</strong>) are stored <strong>on your local device</strong>. They are sent to an external repository (such as GitHub) or an AI provider only when you set one up and use that feature.</li>
+<li><strong>User Data is never sent to or stored on Developer's servers.</strong></li>
+<li>Bonsai-mind does not include advertising trackers or third-party advertising SDKs.</li>
+<li>The trial does not require account registration. However, the Desktop Edition connects to the network on startup and every 24 hours to check for new versions (even if "Check for updates automatically" is turned off in Settings, it still checks once a month during beta). After you register a license key, the app also connects to the network to check the key (Sections 3 and 4).</li></ul>
+<h2>2. Data Controller</h2>
+<ul><li>Business Name: Frac-tart</li>
+<li>Address / Operator Details: Disclosed without delay upon request.</li>
+<li>Contact Email: <a href="mailto:support@bonsai-mind.app">support@bonsai-mind.app</a></li>
+<li>Official Website: <a href="https://bonsai-mind.app/">https://bonsai-mind.app/</a></li></ul>
+<h2>3. Information We Process and Legal Bases</h2>
+<table class="cols-4"><thead><tr><th scope="col">Category</th><th scope="col">Specific Data</th><th scope="col">Purpose of Processing</th><th scope="col">Legal Basis (GDPR)</th></tr></thead><tbody>
+<tr><th scope="row"><strong>1. Desktop License Order &amp; Purchase Records</strong> (via Polar)</th><td data-h="Specific Data">Order ID, order/purchase date, email address, billing name (if provided or for paid orders), country/region, product, refund/chargeback records (for paid orders). <em>(Payment card numbers and full payment credentials are processed exclusively by Polar and its payment processors; Developer never receives them. During beta, an email address is required for the ¥0 order to issue a license key.)</em></td><td data-h="Purpose of Processing">Issuing and confirming Desktop Licenses, providing customer support, processing refunds (for paid orders), preventing fraud, and keeping statutory tax/accounting records.</td><td data-h="Legal Basis (GDPR)">Performance of a contract (Art. 6(1)(b)), legal obligation (Art. 6(1)(c)), legitimate interests in fraud prevention and rights protection (Art. 6(1)(f)).</td></tr>
+<tr><th scope="row"><strong>1b. License Key Checks</strong> (Desktop Edition, after key registration)</th><td data-h="Specific Data">The license key and a device number that cannot be turned back into the original identifier. <em>(Map content, file names, and project names are not sent.)</em></td><td data-h="Purpose of Processing">Activating the key, enforcing the limit of 3 devices per person, and checking that the key is still valid (at activation and every 30 days; 14-day grace for the key check itself, separate from the 30-day beta update check which has no grace period).</td><td data-h="Legal Basis (GDPR)">Performance of a contract (Art. 6(1)(b)).</td></tr>
+<tr><th scope="row"><strong>2. Update Checks</strong> (Desktop Edition — default ON; checks once a month during beta even if turned off in Settings)</th><td data-h="Specific Data">Standard HTTPS request to fetch update information. <em>No device number, license key, or map content is sent; because it is a network request, your IP address reaches the distribution server.</em></td><td data-h="Purpose of Processing">Notifying users of new versions and required updates (including deadlines), performing required beta checks, and fetching release metadata.</td><td data-h="Legal Basis (GDPR)">Legitimate interests in keeping the software secure, up to date, and managing beta operation (Art. 6(1)(f)).</td></tr>
+<tr><th scope="row"><strong>3. Support Communications</strong></th><td data-h="Specific Data">Email address, name (if provided), message contents, and order reference.</td><td data-h="Purpose of Processing">Responding to inquiries, troubleshooting, handling refund or data-subject requests, and identity verification.</td><td data-h="Legal Basis (GDPR)">Performance of a contract (Art. 6(1)(b)), legitimate interests in providing support (Art. 6(1)(f)).</td></tr>
+<tr><th scope="row"><strong>4. Official Website Access Data</strong></th><td data-h="Specific Data">Connection data such as your IP address and browser type, received by the hosting provider (GitHub, Inc.) when a page is served. <em>(We use no analytics tools or cookies. A note that the introduction video has been shown is stored only in your browser and is never sent to us.)</em></td><td data-h="Purpose of Processing">Serving and securing the website.</td><td data-h="Legal Basis (GDPR)">Legitimate interests (Art. 6(1)(f)).</td></tr>
+</tbody></table>
+<h2>4. Complete List of Outbound Network Connections Made by the Desktop App</h2>
+<p>The Bonsai-mind Desktop Edition connects to external servers <strong>only</strong> in the following situations. A single failed update check (3-second timeout) does not stop the app, but during beta an update check must succeed at least once every 30 days (item 1 below). License key checks are handled separately (item 2 below):</p>
+<ol><li><strong>Update Checks (no consent required; default ON; checks once a month during beta even if turned off in Settings)</strong>:<ul><li>On startup and every 24 hours, Bonsai-mind fetches update information (<code>latest.json</code>, default URL: <code>https://bonsai-mind.app/desktop/latest.json</code>) from the distribution server and notifies you in the app of new versions and required update deadlines.</li>
+<li>It does not send your device number, license key, or map content. Because it is a network request, your IP address reaches the distribution server.</li>
+<li>Even if you turn off "Check for updates automatically" in Settings, the app still checks once a month during beta.</li>
+<li>During beta, the app must check for update information at least once every 30 days (with no grace period). If it cannot check for 30 days, the app switches to view and export only until it connects and completes a check. If a required update is not installed by the deadline shown in advance, the app switches to view and export only until updated. In all cases, your data is not deleted.</li></ul></li>
+<li><strong>License Key Checks (after key registration)</strong>:<ul><li>When you enter a license key, and every 30 days after that, the Desktop Edition contacts Polar's license key API. The check sends the license key and a device number that cannot be turned back into the original identifier.</li>
+<li>If the key check cannot connect, the key check itself has a 14-day grace period from the date the check was due (separately, the 30-day beta update check has no grace period). If the key check still cannot complete after that grace period, the app returns to view and export only. User Data is not touched.</li>
+<li>The app does not make this connection during the trial, or after the trial if no key has been entered.</li></ul></li>
+<li><strong>Direct Link Card (OGP) Previews</strong>:<ul><li>When you insert or view a URL card in a mind map, your device makes a <strong>direct</strong> HTTP/HTTPS request to the target website to fetch page title and preview metadata. Requests do not pass through Developer's servers, and Developer does not collect or see those URLs.</li></ul></li>
+<li><strong>AI Features (only if you set them up)</strong>:<ul><li>When you use AI chat or another AI feature, your question, the map content, and your API key are sent directly from your device to the AI provider you configured (Google, Anthropic, OpenAI, or an OpenAI-compatible endpoint you specify). Developer does not receive that content or your API key.</li>
+<li>Each provider's own terms and privacy policy apply to what is sent.</li></ul></li>
+<li><strong>Git Sync (only when you use it)</strong>:<ul><li>When you import, push, pull, or sync with a Git remote you configured (such as GitHub), the project content and history travel directly between your device and that remote.</li></ul></li></ol>
+<h2>5. Third Parties and User-Selected External Services</h2>
+<ol><li><strong>Polar Software, Inc. (Merchant of Record for Desktop Licenses)</strong>:<ul><li><strong>Polar Software, Inc.</strong> (3500 South DuPont Highway, Dover, DE, 19901, USA) handles Desktop License orders (¥0 orders during beta and, where paid sales apply, payment processing, invoicing, tax calculation/remittance such as VAT, sales tax, and JCT, and refunds) and issues and checks license keys.</li>
+<li>Information processed during checkout and key checks is governed by Polar's <a href="https://polar.sh/legal/privacy">Privacy Policy</a>.</li></ul></li>
+<li><strong>GitHub, Inc. (Website and Update Information Hosting)</strong>:<ul><li>Our website and the update metadata (<code>latest.json</code>) are served from GitHub Pages, operated by GitHub, Inc. (United States). Your IP address reaches GitHub as part of the request and is handled under the <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub General Privacy Statement</a>.</li></ul></li>
+<li><strong>Cloudflare, Inc. (Support Email Forwarding)</strong>:<ul><li>Email sent to <a href="mailto:support@bonsai-mind.app">support@bonsai-mind.app</a> reaches Developer through an email forwarding service operated by Cloudflare, Inc. (United States).</li></ul></li>
+<li><strong>External Services You Choose to Connect (GitHub, Git Hosts, AI Providers, AI Agents)</strong>:<ul><li>When you connect Bonsai-mind to Git hosting providers (such as GitHub or GitLab) configure an AI provider, or connect external AI agents via the local MCP server (<code>bonsai-mind-mcp</code>), those connections occur directly under <strong>your own accounts and contracts</strong> with those providers. Developer does not intercept, receive, or store your credentials or synced content.</li></ul></li>
+<li><strong>Ko-fi (Optional Tips)</strong>:<ul><li>Optional tips are accepted on our Ko-fi page, an external service. Information you enter there is handled by Ko-fi and the payment processor it uses under their own policies (<a href="https://more.ko-fi.com/privacy">Ko-fi Privacy Policy</a>). Ko-fi or the payment processor may pass your display name, message, and email address to Developer, who uses them only to confirm the tip and to thank you.</li></ul></li>
+<li><strong>Other Legal Disclosures</strong>:<ul><li>We do not sell your personal data and do not disclose personal data to other third parties except as required by law (including Article 27(1) of Japan's APPI) or with your consent.</li></ul></li></ol>
+<h2>6. International Data Transfers</h2>
+<h3>6.1 Transfers to the United States and Japan's APPI (Article 28) Disclosures</h3>
+<p>When you order or purchase a Desktop License, and when the app checks a license key, relevant order and billing data, your email address, the license key, and a device number that cannot be turned back into the original identifier are processed in the <strong>United States</strong> by <strong>Polar Software, Inc.</strong> (and its sub-processors). In addition, <strong>GitHub, Inc.</strong> (United States) hosts our website and update information, and <strong>Cloudflare, Inc.</strong> (United States) forwards support email.</p>
+<ul><li><strong>Destination Country</strong>: United States of America (Polar Software, Inc., incorporated in Delaware; see each provider's documentation for sub-processor locations).</li>
+<li><strong>Overview of U.S. Legal Framework (APPI Art. 28 Notice)</strong>: The United States does not have a single comprehensive federal data protection statute; privacy is regulated through sector-specific federal laws and state laws (such as the California Consumer Privacy Act / CPRA). The United States participates in the APEC Cross-Border Privacy Rules (CBPR) system. Further official information published by Japan's Personal Information Protection Commission (PPC) is available at <a href="https://www.ppc.go.jp/enforcement/infoprovision/laws/offshore_report_america/#federal">PPC Offshore Report – United States (Federal)</a>.</li>
+<li><strong>Safeguards Applied by Providers</strong>: Polar implements technical and organizational safeguards consistent with international privacy standards as described in the <a href="https://polar.sh/legal/privacy">Polar Privacy Policy</a>. The safeguards of GitHub, Inc. and Cloudflare, Inc. are set forth in their own privacy and security documentation.</li></ul>
+<h3>6.2 Transfers from the EU/EEA and UK (GDPR Chapter V)</h3>
+<ul><li><strong>Transfers to Japan</strong>: Developer is established in Japan. Transfers of personal data from the EU/EEA to Japan rely on the European Commission's <strong>adequacy decision for Japan</strong> (Commission Implementing Decision (EU) 2019/419 under GDPR Article 45). Developer complies with Japan's APPI and the Supplementary Rules applicable to personal data transferred from the EU/EEA.</li>
+<li><strong>Transfers to the United States (Polar, etc.)</strong>: For transfer safeguards applied by Polar Software, Inc. for Desktop License orders, checkout, and key checks (such as Standard Contractual Clauses or the EU-U.S. Data Privacy Framework, where applicable), please refer to the <a href="https://polar.sh/legal/privacy">Polar Privacy Policy</a>.</li></ul>
+<h2>7. Data Retention</h2>
+<ul><li><strong>Desktop License order, billing, and accounting records</strong>: Retained for the period required under Japanese tax laws (generally 7 years) and as necessary to provide support or resolve disputes or chargebacks.</li>
+<li><strong>License key check records</strong>: Kept by Polar while the license is in use, and as needed for support and fraud checks.</li>
+<li><strong>Update-check requests</strong>: Developer keeps no record of them. Records held by the hosting provider (GitHub, Inc.) are handled under its own policies.</li>
+<li><strong>Support inquiries</strong>: Retained for 2 years after resolution, after which unnecessary records are promptly deleted.</li></ul>
+<h2>8. Security Measures</h2>
+<p>To prevent leakage, loss, or damage of handled data, Developer implements the following security measures:</p>
+<ul><li><strong>Data Minimization</strong>: Local-first architecture with zero User Data stored on Developer servers.</li>
+<li><strong>Technical Measures</strong>: License key checks use a device number that cannot be turned back into the original identifier. Update checks and license key checks are encrypted with TLS (HTTPS).</li>
+<li><strong>Oversight of External Environments</strong>: Periodic review of the privacy policies and U.S. legal framework applicable to providers such as Polar.</li></ul>
+<h2>9. Your Privacy Rights</h2>
+<h3>9.1 Rights Under Japan's APPI</h3>
+<p>Under the APPI, you may request notification of purpose of use, disclosure (including records of third-party provision), correction, addition, deletion, suspension of use, erasure, or suspension of third-party provision with respect to retained personal data held by Developer. Please contact us at <a href="mailto:support@bonsai-mind.app">support@bonsai-mind.app</a>. For billing or account records held independently by Polar, please contact Polar directly.</p>
+<h3>9.2 Rights for EU/EEA and UK Residents (GDPR)</h3>
+<p>If you reside in the EU/EEA or UK, you have the following rights under GDPR Articles 15–22 and 77:</p>
+<ol><li><strong>Right of Access (Art. 15)</strong>: Obtain confirmation of whether we process your personal data and request a copy.</li>
+<li><strong>Right to Rectification (Art. 16)</strong>: Request correction of inaccurate or incomplete personal data.</li>
+<li><strong>Right to Erasure / "Right to Be Forgotten" (Art. 17)</strong>: Request deletion of your personal data under applicable conditions.</li>
+<li><strong>Right to Restriction of Processing (Art. 18)</strong>: Request restriction of processing under applicable conditions.</li>
+<li><strong>Right to Data Portability (Art. 20)</strong>: Receive personal data you provided to us in a structured, commonly used, machine-readable format.</li>
+<li><strong>Right to Object (Art. 21)</strong>: Object to processing based on legitimate interests (Art. 6(1)(f)).</li>
+<li><strong>Right to Withdraw Consent (Art. 7(3))</strong>: Withdraw consent at any time for any consent-based processing without affecting prior lawful processing.</li>
+<li><strong>Automated Decision-Making (Art. 22)</strong>: We do not engage in automated decision-making or profiling producing legal or similarly significant effects.</li>
+<li><strong>Right to Lodge a Complaint (Art. 77)</strong>: Lodge a complaint with your local data protection supervisory authority.</li></ol>
+<p>To exercise any of these rights, email <a href="mailto:support@bonsai-mind.app">support@bonsai-mind.app</a>. We will respond within one (1) month as required by GDPR.</p>
+<h2>10. Children's Privacy</h2>
+<p>The Service is not directed to individuals under the age of 16 (or the applicable minimum digital consent age in your jurisdiction), and we do not knowingly collect personal data from children. If we learn that personal data has been collected from a child without parental consent, we will promptly delete it.</p>
+<h2>11. Changes to This Policy and Contact</h2>
+<p>We may update this Privacy Policy to reflect legal changes or product updates. Material changes will be posted on <a href="https://bonsai-mind.app/">https://bonsai-mind.app/</a> prior to taking effect.</p>
+<ul><li>Controller: Frac-tart</li>
+<li>Contact Email: <a href="mailto:support@bonsai-mind.app">support@bonsai-mind.app</a></li>
+<li>Official Website: <a href="https://bonsai-mind.app/">https://bonsai-mind.app/</a></li></ul>
+<p><a href="../">Back to Bonsai-mind</a></p>
   </div>
 </main>
 </body>

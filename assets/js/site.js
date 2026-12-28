@@ -6,10 +6,11 @@
   d.documentElement.classList.add('js');
 
   // data-link の名前 → site.config.js の値。空の値のボタンは「準備中」になる
-  var map = { mac: cfg.downloadMac, windows: cfg.downloadWindows, web: cfg.openWeb, desktop: cfg.buyDesktop, ios: cfg.appStore };
+  var map = { mac: cfg.downloadMac, windows: cfg.downloadWindows, desktop: cfg.buyDesktop, ios: cfg.appStore };
   d.querySelectorAll('[data-link]').forEach(function (a) {
     var k = a.getAttribute('data-link');
     if (k === 'support') { if (cfg.supportEmail) a.href = 'mailto:' + cfg.supportEmail; return; }
+    if (k === 'tip') { if (cfg.tip) { a.href = cfg.tip; a.parentNode.hidden = false; } return; }
     if (map[k]) { a.href = map[k]; return; }
     // 先がまだ無いボタンは「準備中」にして押せなくする
     if (k in map) {

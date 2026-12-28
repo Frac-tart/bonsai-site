@@ -4,7 +4,6 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Terms of use | Bonsai-mind</title>
-<meta name="robots" content="noindex">
 <link rel="canonical" href="https://bonsai-mind.app/legal/terms.html">
 <link rel="icon" href="../favicon.ico" sizes="any">
 <link rel="icon" href="../assets/icon/favicon.svg" type="image/svg+xml">
@@ -18,10 +17,97 @@
   </div>
 </header>
 <main id="main" class="page">
-  <div class="wrap prose">
-    <h1>Terms of use</h1>
-    <p>Coming soon. This page will be published before Bonsai-mind goes on sale.</p>
-    <p><a href="../">Back to Bonsai-mind</a></p>
+  <div class="wrap prose legal">
+<h1>Terms of use</h1>
+<p>Effective Date: December 28, 2026<br>Last Updated: December 28, 2026</p>
+<p>This End User License Agreement ("Agreement") is a legal agreement between you ("User" or "you") and <strong>Frac-tart</strong>, a sole proprietor residing in Japan ("Developer", "we", or "us"), governing your use of the <strong>Bonsai-mind</strong> desktop software (for macOS and Windows, including the bundled local MCP server <code>bonsai-mind-mcp</code>, related updates, and documentation) (the "Software" or the "Desktop Edition").</p>
+<p>By downloading, installing, or using the Software, you agree to be bound by this Agreement. If you do not agree, do not download, install, or use the Software.</p>
+<blockquote><p><strong>Integration files (<code>integrations/</code>)</strong> (such as MCP configuration examples, export format documentation, and AI agent skills published separately by Developer under the MIT License) are governed by their respective MIT License terms.</p></blockquote>
+<h2>1. Definitions</h2>
+<ol><li><strong>"Desktop Edition"</strong> means the binary distribution of the Software for macOS and Windows, including its bundled local MCP server <code>bonsai-mind-mcp</code>.</li>
+<li><strong>"Desktop License"</strong> means a per-user license obtained by an individual to keep using every feature of the Desktop Edition after the trial. During beta, it is provided at ¥0 (an email address is required). A license key is issued upon checkout. Free license keys are valid during beta only; after the Desktop Edition becomes paid, free keys cannot continue editing and a paid license is required.</li>
+<li><strong>"Merchant of Record" ("MoR")</strong> means <strong>Polar Software, Inc.</strong> (a Delaware corporation, United States, <a href="https://polar.sh">https://polar.sh</a>), which handles Desktop License orders and key issuance and, where paid sales apply, acts as the authorized reseller and merchant of record for payment processing, invoicing, tax collection/remittance, and refunds.</li>
+<li><strong>"User Data"</strong> means all mind maps, Markdown files, attachments, comments, Git repositories, and other content created, edited, stored, or opened by you using the Software.</li></ol>
+<h2>2. License Grant and Scope</h2>
+<ol><li>Subject to your compliance with this Agreement, Developer grants you a limited, non-exclusive, non-transferable, non-sublicensable, revocable license to download, install, and use the Software.</li>
+<li>The Software is <strong>closed-source, proprietary software</strong> and is licensed, not sold. No title or ownership of intellectual property rights in the Software is transferred to you.</li>
+<li>Personal use and work use have the same terms and the same price.</li></ol>
+<h3>2.1 Desktop Edition trial</h3>
+<ol><li>The Desktop Edition can be used with every feature for <strong>2 weeks (14 days)</strong> from first launch, with no sign-up. The trial does not require an account, an email address, or a network connection for license key checks. However, during beta the app checks for new versions on startup and every 24 hours (even if "Check for updates automatically" is turned off in Settings, it still checks once a month during beta), and the 30-day update check and required update rules in Section 2.4 apply during the trial as well.</li>
+<li>After the trial, if there is no valid license key, you can still open, read, search, and export your projects. Creating, editing, deleting, importing, attaching files, saving or syncing with Git, and using AI are not available. User Data is not deleted or rewritten.</li></ol>
+<h3>2.2 Desktop License terms</h3>
+<ol><li>A Desktop License is licensed <strong>per individual user (one person)</strong>. One license key may be activated on up to <strong>3 devices</strong> used by that person.</li>
+<li>You may not share or rotate a single license key among multiple people. If multiple people use the Desktop Edition, one license is required per person.</li>
+<li>To move to another device, use "Remove this device" in the app to free a slot. If you have reached the device limit, remove another device first.</li>
+<li>The Desktop Edition is currently in beta, and during beta the Desktop License is provided at <strong>¥0 (free)</strong>. You receive a license key through a ¥0 checkout on Polar (an email address is required). <strong>Free license keys are valid during beta only.</strong></li>
+<li>Developer may charge for the Desktop Edition in the future. After the Desktop Edition becomes paid, free keys cannot continue editing and a paid license is required to continue editing (even without a paid license, User Data is not deleted and remains available to view and export as described in Section 2.1(2)). If a paid price is introduced, the price and terms will be displayed on our official website or Polar's checkout page at that time. Developer does not guarantee specific future features, a fixed release schedule, or perpetual compatibility with all future operating system versions.</li></ol>
+<h3>2.3 License key checks</h3>
+<ol><li>When you enter a license key, the Desktop Edition contacts Polar's license key API and activates the key.</li>
+<li>After that, the Desktop Edition checks that the key is still valid <strong>every 30 days</strong>.</li>
+<li>A check sends <strong>the license key</strong> and <strong>a device number that cannot be turned back into the original identifier</strong>. It does not send map content, file names, or project names.</li>
+<li>If a license key check cannot connect, the key check itself has a <strong>14-day</strong> grace period from the date the check was due (however, during beta the separate 30-day update check in Section 2.4 still applies with no grace period). If the key check still cannot complete after that grace period, the app returns to the view-and-export state in Section 2.1(2). User Data is not touched.</li>
+<li>If a key is revoked—such as after a refund, breach of this Agreement, or when free beta keys end upon transition to paid Desktop licensing—the next check returns the app to the state in Section 2.1(2).</li></ol>
+<h3>2.4 Beta update checks and required updates</h3>
+<ol><li>During beta, the Desktop Edition must check for update information at least <strong>once every 30 days</strong>. If it cannot check for 30 days, the app switches to the view-and-export state in Section 2.1(2) until it connects and completes a check. There is no grace period for this 30-day requirement.</li>
+<li>When an update is required, the deadline is shown in the app in advance. If the required update is not installed by the deadline, the app switches to the view-and-export state in Section 2.1(2) until updated.</li>
+<li>Even if "Check for updates automatically" is turned off in Settings, the app still checks for updates once a month during beta. Update checks do not send your device number, license key, or map content; because it is a network request, your IP address reaches the distribution server.</li>
+<li>In all of the cases above, User Data is not deleted and you can still view and export your projects.</li></ol>
+<h2>3. iPhone and iPad App</h2>
+<p>This Agreement does not cover any iPhone or iPad app. Separate terms will be provided when one is released.</p>
+<h2>4. Desktop License Orders, Payment, Refunds, and Voluntary Tips</h2>
+<ol><li><strong>Orders, Sales, and Payment Processing</strong>:<ul><li>Desktop License orders (¥0 orders during beta and, if paid in the future, sales, payment processing, invoicing, and applicable taxes such as Japanese Consumption Tax, VAT, or sales tax) and license key issuance are handled by <strong>Polar Software, Inc.</strong> as Merchant of Record. Your order or purchase is also subject to Polar's <a href="https://polar.sh/legal/checkout-buyer-terms">Checkout Buyer Terms and Conditions</a>.</li>
+<li>During beta, the Desktop License is <strong>¥0</strong> (an email address is required at checkout). Free license keys are valid during beta only; after the Desktop Edition becomes paid, free keys cannot continue editing and a paid license is required. If Developer charges for the Desktop Edition in the future, pricing will be as displayed on our official website (<a href="https://bonsai-mind.app/">https://bonsai-mind.app/</a>) or Polar's checkout page at the time of purchase (applicable taxes are calculated and added by Polar based on your location).</li>
+<li>After checkout, Polar sends a license key. You enter that key in the Desktop Edition.</li></ul></li>
+<li><strong>Refund Policy</strong>:<ul><li>During beta, the Desktop License is ¥0, so no payment or refund applies.</li>
+<li>If the Desktop License becomes paid in the future, you can try every feature of the Desktop Edition for 2 weeks before purchasing; because the Desktop License is digital software, <strong>all sales will be final and non-refundable in principle after checkout</strong>. Statutory rights are not restricted.</li>
+<li>Limited exceptions for paid orders (clear billing errors, non-delivery or severe unfixable defects, and mandatory statutory consumer rights including the EU/EEA 14-day right of withdrawal where applicable) and procedures are governed by our Refund Policy (<a href="https://bonsai-mind.app/legal/refund.html">https://bonsai-mind.app/legal/refund.html</a>).</li>
+<li>If a paid Desktop License is exceptionally refunded, the license key for that order is revoked. After the next key check, the Desktop Edition returns to view and export only.</li></ul></li>
+<li><strong>Voluntary Tips / Support</strong>:<ul><li>Developer accepts optional tips (such as the price of a coffee) through Ko-fi, an external service. Such contributions are voluntary gifts and are not payment for goods, services, or a Desktop License. Voluntary contributions do not grant a license or any special benefits and are not eligible for refunds.</li></ul></li></ol>
+<h2>5. Restrictions and Reverse Engineering</h2>
+<p>You agree not to:</p>
+<ol><li>Transfer, assign, rent, lease, lend, resell, share, sublicense, publicly transmit, or redistribute the Software or any Desktop License right, including a license key, to any third party (excluding sharing links to Developer's official download page).</li>
+<li>Bypass, disable, circumvent, or tamper with the Desktop Edition trial period, beta update checks or required update mechanisms, license key checks, or the device limit.</li>
+<li>Copy (except as reasonably necessary for normal execution and backup), modify, adapt, translate, or create derivative works of the Software.</li>
+<li>Reverse engineer, decompile, disassemble, or otherwise attempt to derive the source code or underlying structure of the Software, <strong>except to the extent expressly permitted by mandatory applicable law notwithstanding this limitation</strong> (including mandatory statutory exceptions under the Japanese Copyright Act, such as Articles 30-4 and 47-3 where applicable, or interoperability decompilation rights under EU Directive 2009/24/EC).</li>
+<li>Remove or alter any copyright, trademark, or other proprietary notices contained in the Software.</li>
+<li>Use the Software in violation of applicable laws or to infringe the rights of any third party.</li></ol>
+<h2>6. Intellectual Property and Third-Party Components</h2>
+<ol><li>All intellectual property rights in and to the Software remain the sole property of Developer or its licensors.</li>
+<li>The Software may bundle open-source or third-party components governed by their respective license terms (disclosed within the Software or accompanying notices). To the extent of any conflict, those third-party licenses govern solely with respect to the applicable third-party components.</li>
+<li>You retain full ownership of all User Data. Developer claims no ownership or rights over your User Data.</li></ol>
+<h2>7. User Data, Third-Party Services, and Backups</h2>
+<ol><li>User Data is stored on your local device. If you choose to use an external service (such as GitHub or an AI provider), the data that service needs is sent to it. User Data is never transmitted to or stored on Developer's servers.</li>
+<li>Features that connect to external services—including link card (OGP) previews, Git synchronization, AI providers you configure, and third-party AI agents connected via the local MCP server (<code>bonsai-mind-mcp</code>)—operate directly between your device and those external services under your own agreements with them. Developer is not responsible for the availability, security, or policies of third-party services.</li>
+<li>Because Developer has no access to your User Data and cannot recover lost files, you are solely responsible for maintaining backups of your User Data.</li>
+<li>Outbound network communications (such as update checks and license key checks) and privacy practices are governed by our Privacy Policy (<a href="https://bonsai-mind.app/legal/privacy.html">https://bonsai-mind.app/legal/privacy.html</a>).</li></ol>
+<h2>8. Disclaimer of Warranties and Limitation of Liability</h2>
+<ol><li><strong>AS-IS Disclaimer</strong>: The Software is provided <strong>"AS IS"</strong> and <strong>"AS AVAILABLE"</strong>, without warranty of any kind, whether express, implied, or statutory, including without limitation any implied warranties of merchantability, fitness for a particular purpose, accuracy, uninterrupted operation, or non-infringement.</li>
+<li><strong>Limitation of Liability for Ordinary Negligence (Compliance with Japan's Consumer Contract Act)</strong>:<ul><li><strong>Except in cases of Developer's willful misconduct or gross negligence</strong> (that is, solely where liability arises from Developer's <strong>slight/ordinary negligence</strong> in breach of contract or tort), Developer shall only be liable for direct and ordinary damages actually incurred by you, and shall not be liable for any lost profits, loss or corruption of data, business interruption, indirect, incidental, special, punitive, or consequential damages.</li>
+<li>Where Developer is liable solely due to <strong>slight/ordinary negligence</strong>, Developer's aggregate total liability shall not exceed:<ul><li><strong>For Desktop License purchasers</strong>: the total purchase price actually paid by you for the Desktop License giving rise to the claim;</li>
+<li><strong>For users who have not paid</strong>: the total amount the user has paid to the Developer (JPY 0 if the user has paid nothing).</li></ul></li></ul></li>
+<li><strong>No Exclusion for Willful Misconduct or Gross Negligence</strong>: Nothing in this Section limits or excludes Developer's liability for willful misconduct or gross negligence, or any other liability that cannot be limited or excluded under mandatory applicable law.</li></ol>
+<h2>9. Termination</h2>
+<ol><li>You may terminate this Agreement at any time by uninstalling the Software from all devices and destroying all copies.</li>
+<li>Developer may terminate your license if you materially breach this Agreement and fail to cure within a reasonable period after notice (or immediately in cases of serious abuse, fraud, or unauthorized redistribution).</li>
+<li>Upon termination, you must cease using the Software and delete all copies. Termination does not affect your ownership of or access to your local User Data files (Markdown, JSON, Git repositories, etc.).</li></ol>
+<h2>10. Amendments</h2>
+<p>Developer may amend this Agreement when reasonably necessary (such as due to legal changes, product updates, or payment platform changes) in accordance with Article 548-4 of the Civil Code of Japan. We will publish the updated Agreement and its effective date on <a href="https://bonsai-mind.app/">https://bonsai-mind.app/</a> or within the Software reasonably in advance. Continued use of the Software after the effective date constitutes acceptance of the amended Agreement.</p>
+<h2>11. Severability</h2>
+<p>If any provision of this Agreement is held invalid or unenforceable under applicable law, the remaining provisions shall continue in full force and effect.</p>
+<h2>12. Governing Law and Jurisdiction</h2>
+<ol><li>This Agreement is governed by and construed in accordance with the <strong>laws of Japan</strong>, excluding its conflict-of-laws rules and the United Nations Convention on Contracts for the International Sale of Goods (CISG). Nothing in this clause deprives consumers of the protection afforded by mandatory consumer protection laws of their country of habitual residence.</li>
+<li>Any dispute arising out of or relating to this Agreement or the Software shall be subject to the exclusive jurisdiction of the Tokyo District Court as the court of first instance, unless mandatory applicable consumer protection or procedural laws require otherwise.</li></ol>
+<h2>13. Contact</h2>
+<ul><li>Developer / Operator: Frac-tart</li>
+<li>Support Email: <a href="mailto:support@bonsai-mind.app">support@bonsai-mind.app</a></li>
+<li>Official Website: <a href="https://bonsai-mind.app/">https://bonsai-mind.app/</a></li></ul>
+<h2>Appendix: Trial and License Examples (FAQ)</h2>
+<p>This Appendix provides practical examples to help clarify Section 2. In the event of any conflict, the main text of this Agreement governs. If you are unsure, please contact us using Section 13.</p>
+<ul><li><strong>Q1. Can I use Bonsai-mind for work?</strong><ul><li>A. Yes. Personal use and work use have the same terms and pricing. During beta, the Desktop Edition is ¥0 (try for 2 weeks with no sign-up, then register a free license key). Free license keys are valid during beta only; after the Desktop Edition becomes paid, free keys cannot continue editing and a paid license is required.</li></ul></li>
+<li><strong>Q2. What happens to my data if I do not register a license key after the trial?</strong><ul><li>A. Your data is not deleted. You can still open, read, and export your projects. Creating or editing needs a valid license key. The same applies if a beta update check has not succeeded for 30 days, if a required update deadline passes, or if you do not have a paid license after paid licensing begins: data is not deleted and view and export remain available.</li></ul></li>
+<li><strong>Q3. How many devices does one license key cover?</strong><ul><li>A. One key is for one person and up to 3 devices. If several people use the Desktop Edition, each needs their own key. To change devices, remove this device in the app.</li></ul></li>
+<li><strong>Q4. What is sent when the app checks the key?</strong><ul><li>A. The license key and a device number that cannot be turned back into the original identifier. The check runs when you activate the key, and every 30 days after that. The key check itself has a 14-day grace period when offline; separately, during beta the app must check for updates at least once every 30 days with no grace period (even if "Check for updates automatically" is turned off in Settings, it checks once a month during beta). Your maps are not sent.</li></ul></li></ul>
+<p><a href="../">Back to Bonsai-mind</a></p>
   </div>
 </main>
 </body>
